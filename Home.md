@@ -19,6 +19,8 @@ We are 4 man and 1 woman, our age range is
 
 ## Client
 
+-The open house. 
+
 ### Other stakeholders in the project
 - Course team
 
