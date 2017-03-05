@@ -13,7 +13,7 @@ Team Members:
 <a href="https://github.com/meitarsh">
 <img src="https://avatars1.githubusercontent.com/u/26038128?v=3&s=460" alt="Scott Chacon" width="100" height="100">
 <a href="https://github.com/Oterem">
-<img src="https://avatars3.githubusercontent.com/u/26056415?v=3&s=460" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
+<img src="https://avatars3.githubusercontent.com/u/26056415?v=3&s=460" alt="Jessica Lord" width="100" height="100"><sup></sup>
 
 ## Team Diversity
 We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
