@@ -5,7 +5,11 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-0.
+0.design the first page of the app .
+1.make a page that represent the calendar . 
+2.get and show all the Facebook events from one known page.
+3. we don't going to upload to data base in this level. 
+4. in that level we still don't know how we going to update the data base and how we going to upload the event in to the calendar. 
 
 ### Initial Planning
 
@@ -34,4 +38,3 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Testing Strategy
 
 e.g., we will write a manual acceptance test script for every major use case and automated unit tests for core functionality.
-
