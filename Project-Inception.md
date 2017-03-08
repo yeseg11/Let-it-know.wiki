@@ -5,15 +5,12 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Feature List
 
-0.design the first page of the app .
+0. design basic design level including a basic monthly calender
 
-1.make a page that represent the calendar.
- 
-2.get and show all the Facebook events from one known page.
+1. try to sync a non-dynamic facebook event page to the calender
 
-3.we don't going to upload to data base in this level.
+2. try to load the facebook page directly from a database and use the previous engine (level 2 engine) to load events to calenders
 
-4.in that level we still don't know how we going to update the data base and how we going to upload the event in to the calendar. 
 
 ### Initial Planning
 
