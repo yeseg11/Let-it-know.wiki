@@ -34,12 +34,8 @@ Our age range is 21-27.
 - LGBT community in Jerusalem.
 
 ## Team Values
-
-0. Avi Cohen- 
-0. Zeev Melumian
-0. Meitar Shukrun
-0. Sagi Marciano
-0. Omri Terem
+In this particular project we emphasize the team work, collaborations and sharing knowlegde.
+We understand that each one of us has its strong points (e.g programming,design etc) so we need to listen to each other, be tolerant and keep on open minded atmosphere. 
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/Let-it-know/Lobby)
