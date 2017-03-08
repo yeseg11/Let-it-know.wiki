@@ -15,25 +15,36 @@ Welcome to the Let-it-know wiki!
 <img src="https://avatars3.githubusercontent.com/u/26056415?v=3&s=460" alt="Jessica Lord" width="100" height="100"><sup></sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 
+We are 4 men and 1 woman. 
+All of us are third year students in software engineering department at JCE.
+Our age range is 21-27.
+
+
+
+
+
 
 ## Client
 
--The open house. 
+-The open house for pride and tolerance in Jerusalem. 
 
 ### Other stakeholders in the project
-- Course team
+- Course team.
+- LGBT organizations.
+- LGBT community in Jerusalem.
 
 ## Team Values
 
-0. A
-0. B
-0. C
+0. Avi Cohen- 
+0. Zeev Melumian
+0. Meitar Shukrun
+0. Sagi Marciano
+0. Omri Terem
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/project/repo)
+We discuss development at our [gitter channel](https://gitter.im/Let-it-know/Lobby)
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+Please post suggestions and bug report as issues. You can also use the tag [project issue page](https://github.com/yeseg11/Let-it-know/issues) at Github
 
 
 <sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
