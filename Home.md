@@ -26,7 +26,7 @@ Our age range is 21-27.
 
 ## Client
 
--The open house for pride and tolerance in Jerusalem. 
+-The open house for pride and tolerance in Jerusalem. - an organization responsible for the LGBT community at Jerusalem
 
 ### Other stakeholders in the project
 - Course team.
