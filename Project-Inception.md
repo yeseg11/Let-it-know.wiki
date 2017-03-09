@@ -9,9 +9,9 @@ our third step is to start developing the basic page design and a basic calendar
 
 our fourth step is to create permission database (or system) and combine it with event database (or system) and combine it to the basic page setup from the third step.
 
-our fifth step is to add expertise our previous engines and fuse them into one - our systems will also be more dynamic and their input will vary on database.
+our fifth step is to enhance our previous engines and fuse them into one - our systems will also be more dynamic and their input will vary on database.
 
-our sixth step is to add recommendations list and to add optional feautres depended on time.	
+our sixth step is to add recommendations list and to add optional feautures (depends on time).	
 
 ### Initial Feature List
 
