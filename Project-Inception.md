@@ -15,6 +15,16 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Initial Planning
 
 ![Iterations Diagram](https://github.com/yeseg11/Let-it-know/blob/master/New%20Doc%202017-03-08%20%281%29.jpg)
+
+####time Estimation:
+1. Iteration 0 :  1.3.17-9.3.17 (only a few days) .
+2. Iteration 1 :  complete until 26.3.17(second meeting with the contact man) .
+3. Iteration 2 :  estimated completion time- 3 weeks .
+4. Iteration 3 :  estimates completion time- 4 weeks . 
+5. Iteration 4 :  estimated completion time- 3 weeks . 
+6. Iteration 5 :  last fixes and costumer installation- 3 weeks .
+
+
 ### Risk Management
 
 |   | Risk | Severity | Response |
