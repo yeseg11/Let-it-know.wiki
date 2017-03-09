@@ -19,9 +19,11 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 |   | Risk | Severity | Response |
 |---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
+| 1 | Unknown development environment| Medium | 1. Watching tutorials on Youtube.<br/> 2. Formal materials on the internet. <br/> 3. Consulting Dr. Yagel and Yaacov. |
+| 2 | Low performance - server dealing with lots of requests | High | 1. Using firebase service as a stable platform.|
+| 3 | Unsatisfied Client | Low | 1. Monthly meeting and monitor our progress. |
+|4|Estimations|High|1. Pre-planned schedule<br/>2. Efficient time use<br/>3. assigning tasks according member's program abilities.<br/>4. Set goals and milestones. |
+|5|Inexperienced team|Medium|1. Consult Dr. Yagel, Yaacov and Hadas.<br/>2. Share knowledge with other friends in class.<br/> |
 
 ## Development
 
