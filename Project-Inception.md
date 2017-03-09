@@ -14,6 +14,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Initial Planning
 
+![Iterations Diagram](https://github.com/yeseg11/Let-it-know/blob/master/New%20Doc%202017-03-08%20%281%29.jpg)
 ### Risk Management
 
 |   | Risk | Severity | Response |
