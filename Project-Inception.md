@@ -24,7 +24,7 @@ our sixth step is to add recommendations list and to add optional feautures (dep
 
 ### Initial Planning
 
-![Iterations Diagram](https://github.com/yeseg11/Let-it-know/blob/master/New%20Doc%202017-03-08%20%281%29.jpg)
+![Iterations Diagram](https://github.com/yeseg11/Let-it-know/blob/master/pic/New%20Doc%202017-03-08%20(1).jpg)
 
 ####time Estimation:
 1. Iteration 0 :  1.3.17-9.3.17 (only a few days) .
