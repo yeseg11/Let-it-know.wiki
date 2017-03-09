@@ -55,6 +55,7 @@ Google Chrome browser and Apple Safari browser, our API will include calandar AP
 The product will be delivered and distribute to the client via Firebase sercive.
 
 ### Version Control
+Using a master and branches. Each megre will be test and verify no collisions.
 
 ### Coding Convention
 Code share will be via Github
