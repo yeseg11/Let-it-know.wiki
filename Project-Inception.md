@@ -35,7 +35,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 |4|Estimations|High|1. Pre-planned schedule<br/>2. Efficient time use<br/>3. assigning tasks according member's program abilities.<br/>4. Set goals and milestones. |
 |5|Inexperienced team|Medium|1. Consult Dr. Yagel, Yaacov and Hadas.<br/>2. Share knowledge with other friends in class.|
 |6|Changing in client's demands|Medium|1. Pre coordination in changes<br/>2. Write the client's requierments and let the client review it. After it's review, consider decline client's changes.|
-|7|Disproportional requirements|High|1. Consider client's requierments and if needed decline|
+|7|Disproportional requirements|High|1. Consider client's requierments and if needed decline.
 
 ## Development
 
