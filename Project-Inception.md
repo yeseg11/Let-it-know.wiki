@@ -1,15 +1,25 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+our first step is to plan how our software should theoriticilly work and draw our systems and subsystems to understand the software design.
+
+our second step is to list the API(s) that we would use and attempt basic code with them to understand their work, at the end of this step we would have a list of our chosen APIs.
+
+our third step is to start developing the basic page design and a basic calendar and attempt the hardest part imagined - add a basic Facebook event handler.
+
+our fourth step is to create permission database (or system) and combine it with event database (or system) and combine it to the basic page setup from the third step.
+
+our fifth step is to add expertise our previous engines and fuse them into one - our systems will also be more dynamic and their input will vary on database.
+
+our sixth step is to add recommendations list and to add optional feautres depended on time.	
 
 ### Initial Feature List
 
-0. design basic design level including a basic monthly calender
+0. design basic design level including a basic monthly calendar
 
-1. try to sync a non-dynamic facebook event page to the calender
+1. try to sync a non-dynamic facebook event page to the calendar
 
-2. try to load the facebook page directly from a database and use the previous engine (level 2 engine) to load events to calenders
+2. try to load the facebook page directly from a database and use the previous engine (level 2 engine) to load events to calendars
 
 
 ### Initial Planning
@@ -38,7 +48,8 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 |7|Disproportional requirements|High|1. Consider client's requierments and if needed decline.
 
 ## Development
-
+The software will be developed on Visual Studio Code IDE and Notepad++ and will be tested on 
+Google Chrome browser and Apple Safari browser, our API will include calandar API that we will choose at a later step, our database and website will be hosted on Google Firebase server.
 ### Tools
 
 ### Deployment
