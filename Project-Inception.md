@@ -50,14 +50,14 @@ our sixth step is to add recommendations list and to add optional feautres depen
 ## Development
 The software will be developed on Visual Studio Code IDE and Notepad++ and will be tested on 
 Google Chrome browser and Apple Safari browser, our API will include calandar API that we will choose at a later step, our database and website will be hosted on Google Firebase server.
-### Tools
 
-### Deployment
+### Tools
+The product will be delivered and distribute to the client via Firebase sercive.
 
 ### Version Control
 
 ### Coding Convention
-
+Code share will be via Github
 ### Initial Architecture
 
 ![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
