@@ -61,7 +61,7 @@ Using a master and branches. Each megre will be test and verify no collisions.
 Code share will be via Github
 ### Initial Architecture
 
-![Deployment Diagram](http://agilemodeling.com/images/models/freeForm.JPG)
+![Deployment Diagram](https://github.com/yeseg11/Let-it-know/blob/master/pic/New%20Doc%202017-03-13.jpg)
 
 ### Testing Strategy
 
