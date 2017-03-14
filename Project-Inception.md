@@ -52,7 +52,7 @@ The software will be developed on Visual Studio Code IDE and Notepad++ and will 
 Google Chrome browser and Apple Safari browser, our API will include calandar API that we will choose at a later step, our database and website will be hosted on Google Firebase server.
 
 ### Tools
-The product will be delivered and distribute to the client via Firebase sercive.
+The product will be delivered and distribute to the client via Firebase service.
 
 ### Version Control
 Using a master and branches. Each megre will be test and verify no collisions.
