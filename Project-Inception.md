@@ -26,7 +26,7 @@ our sixth step is to add recommendations list and to add optional feautures (dep
 
 ![Iterations Diagram](https://github.com/yeseg11/Let-it-know/blob/master/pic/New%20Doc%202017-03-08%20(1).jpg)
 
-####time Estimation:
+#### time Estimation:
 1. Iteration 0 :  1.3.17-9.3.17 (only a few days) .
 2. Iteration 1 :  complete until 26.3.17(second meeting with the contact man) .
 3. Iteration 2 :  estimated completion time- 3 weeks .
