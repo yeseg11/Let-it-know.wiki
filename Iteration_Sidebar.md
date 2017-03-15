@@ -1,1 +1,0 @@
-We divided our progress into Iterations, we are planning 4 iterations in total exluding first iteration which is initial iteration for documentation
