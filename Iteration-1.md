@@ -1,11 +1,11 @@
 # Still under construction
 
-At this Iteration we would have a prototype software at hand
+At this Iteration we would have a prototype software in hand.
 
-the prototype software would:
+The prototype software would:
 
-* Display calendar view (monthly or agenda)
-* Sync with predefined Facebook page to display Facebook events
+* Display calendar view (monthly or agenda).
+* Sync with predefined Facebook page to display Facebook events.
 
 
-at the end of this iteration, we would have also defined software requirements and also our software design
+at the end of this iteration, we would have also defined software requirements and also our software design.
