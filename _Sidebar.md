@@ -10,3 +10,14 @@
  
   * [Iteration 0](https://github.com/yeseg11/Let-it-know/wiki/Iteration-0)
 
+  * [Iteration 1](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1)
+
+  * [Iteration 2](https://github.com/yeseg11/Let-it-know/wiki/Iteration-2)
+
+  * [Iteration 3](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3)
+
+  * [Iteration 4](https://github.com/yeseg11/Let-it-know/wiki/Iteration-4)
+
+* Manuals:
+ 
+ * [User manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
