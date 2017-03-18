@@ -28,11 +28,11 @@ our sixth step is to add recommendations list and to add optional feautures (dep
 
 #### time Estimation:
 1. Iteration 0 :  1.3.17-9.3.17 (only a few days) .
-2. Iteration 1 :  complete until 26.3.17(second meeting with the contact man) .
+2. Iteration 1 :  complete until 30.4.17(second meeting with the contact man) .
 3. Iteration 2 :  estimated completion time- 3 weeks .
 4. Iteration 3 :  estimates completion time- 4 weeks . 
 5. Iteration 4 :  estimated completion time- 3 weeks . 
-6. Iteration 5 :  last fixes and costumer installation- 3 weeks .
+6. Iteration 5 :  last fixes and costumer installation- 3 weeks .(*if necessary)
 
 
 ### Risk Management
