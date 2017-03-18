@@ -15,7 +15,7 @@ our sixth step is to add recommendations list and to add optional feautures (dep
 
 ### Initial Feature List
 
-0. design basic design level including a basic monthly calendar
+0. Make a basic design level including a basic monthly calendar
 
 1. try to sync a non-dynamic facebook event page to the calendar
 
