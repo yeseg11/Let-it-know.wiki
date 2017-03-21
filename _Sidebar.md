@@ -5,6 +5,7 @@
 * Pre-project:
 
    * [Project Inception](https://github.com/yeseg11/Let-it-know/wiki/Project-Inception)
+   * [SRS](https://github.com/yeseg11/Let-it-know/wiki/SRS)
 
 * Iterations:
  
