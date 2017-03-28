@@ -36,7 +36,8 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ##     2. UML Modeling
 
-Behaviour
+Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
+
 
 ##     3. Persistence
 
