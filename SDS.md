@@ -34,8 +34,8 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ## Related Documentation
 
-*[SDS Review summary](https://github.com/yeseg11/Let-it-know/wiki/SRS)
-*[team](https://github.com/yeseg11/Let-it-know/wiki/Team)
+[SDS Review summary](https://github.com/yeseg11/Let-it-know/wiki/SRS)
+[team](https://github.com/yeseg11/Let-it-know/wiki/Team)
 
 ##     2. UML Modeling
 
