@@ -41,7 +41,13 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 * Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
 ![](https://github.com/yeseg11/Let-it-know/blob/master/pic/Deployment%20Diagram.png)
+
+*CRC Cards: show the class responsibilities and other classs connection.
+
+*Class Diagrams: represent the object oriented view and classs asssociations of a system.
+
 * State Charts: Describing behaviour inside the application.<br/>
+
 ### Behaviour
 #### Display Behaviour 
 ![](https://github.com/yeseg11/Let-it-know/blob/master/pic/State%20Chart%20-%20Display.PNG)
