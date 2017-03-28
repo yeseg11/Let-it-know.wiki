@@ -1,8 +1,8 @@
-##SDS - Software Design Specification
+# **SDS - Software Design Specification**
 
-1. Main Product Features & Capabilities
+##     1. Main Product Features & Capabilities
 
-Introduction Document Goals
+###     Introduction Document Goals
 
 According to the use cases and the user stories we described on the SRS page before, we'll build a guideline scheme for our project.
 
@@ -10,10 +10,35 @@ This Document will describe the system architecture.
 
 The goal of design page are:
 
-Preparation for the realization of our software.
-Help us to split the tasks of the implementation between team members.
-Checking correctness of software design.
-Save coding cumbersome
-Realizing preparation clearly code
-Focus on the developments we should think about in advance, before we start coding.
-In this document you will find several diagrams: Deployment diagram, CRC Cards, Class diagram and sequence diagrams.
+* Preparation for the realization of our software.
+* Help us to split the tasks of the implementation between team members.
+* Checking correctness of software design.
+* Save coding cumbersome
+* Realizing preparation clearly code
+* Focus on the developments we should think about in advance, before we start coding.
+
+In this document you will find several diagrams: Deployment diagram, CRC Cards, Class diagram and state chart.
+
+### Capabilities:
+
+##     2. UML Modeling
+
+Behaviour
+
+##     3. Persistence
+
+All the data will be saved on mysql DataBase.
+Data store structure:
+
+4. Non-functional Requirements
+
+* Verification will be by e-mail and password.
+* The password Encrypted using MD5.
+* The organization was based server Linux with WHM and Cpanel.
+* The database should be quick.
+* a simple interface that can be understood quickly.
+* The system will work with MySQL database.
+* The system will require the user when registering to agree the terms of use of the organization.
+* The Registration to be free.
+
+Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
