@@ -83,6 +83,11 @@ Deployment Diagram: Description of visualize the topology of the hardware and de
 | 6 | Changing in client's demands | Medium | 1 | 1. Pre coordination in changes<br/>2. Write the client's requierments and let the client review it. After it's review, consider decline client's changes.|
 | 7 |Disproportional requirements| High | 1 |1. Consider client's requierments and if needed decline.
 
-## 6. User Manual
+## 6. CRC - Class Responsibility Collaborator
+
+![](https://github.com/yeseg11/Let-it-know/blob/master/pic/CRC%20-%20All.png)
+
+
+## 7. User Manual
 
 [User manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
