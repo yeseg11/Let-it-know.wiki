@@ -21,6 +21,19 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ### Capabilities:
 
+|   | Main ability | Description | Risks |
+|---|------|----------|----------|
+| 1 | Distribution| Using distributing platforms such as Firebase. This is the platform that we will use during the development, it can be a different one than what the organization will want in the future. | High |
+| 2 | Sign-in | the administrator can sign in to the service using username and password that we provide, and action | High|
+| 3 | Add permissions to the system   | The administrator can add permission to sync the app with the Facebook / Google calendar page of an organization that wants to. | Medium |
+| 4 | Deleting permission from system  |  The administrator can download permission to sync the app with a Facebook / Google calendar page for an organization.  | Medium |
+| 5 | Add to recommendations list | The administrator can add a recommendation to the list of recommendations published in the app. | Medium |
+| 6 | Deletes a recommendation for the list of recommendations | The administrator can delete a recommendation from the list of recommended recommendations in the app. | Medium |
+| 7 | Add event | The Facebook / Google Calendar Manager of an organization adds an event to the organization's calendar that syncs with the app, if authorized. | Medium |
+| 8 | Using App | User can view events synced with the app, switch from monthly / weekly / daily view mode, select an organization's event view, and view the list of recommendations. | Low |
+
+
+
 ##     2. UML Modeling
 
 Behaviour
