@@ -10,7 +10,7 @@
 
 * Iterations:
  
-  * [Iteration 0 ZFR](https://github.com/yeseg11/Let-it-know/wiki/Iteration-0)
+  * [Iteration 0 ZFR](https://github.com/yeseg11/Let-it-know/wiki/Iteration-0-ZFR)
 
   * [Iteration 1](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1)
 
