@@ -53,6 +53,8 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 ### Behaviour
 #### Display Behaviour 
 ![](https://github.com/yeseg11/Let-it-know/blob/master/pic/State%20Chart%20-%20Display.PNG)
+#### Users Behaviour
+![](https://github.com/yeseg11/Let-it-know/blob/master/pic/Sequence%20Diagram.PNG) 
 
 
 ##     3. Persistence
