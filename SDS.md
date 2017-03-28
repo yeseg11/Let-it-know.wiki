@@ -45,7 +45,7 @@ Deployment Diagram: Description of visualize the topology of the hardware and de
 All the data will be saved on mysql DataBase.
 Data store structure:
 
-4. Non-functional Requirements
+## 4. Non-functional Requirements
 
 * Verification will be by e-mail and password.
 * The password Encrypted using MD5.
