@@ -19,7 +19,7 @@ The goal of design page are:
 
 In this document you will find several diagrams: Deployment diagram, CRC Cards, Class diagram and state chart.
 
-### Capabilities:
+ ### Capabilities:
 
 |   | Main ability | Description | Risks |
 |---|------|----------|----------|
@@ -39,19 +39,19 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ##     2. UML Modeling
 
-### Class Diagrams: will be presented later on, after writing first code.
+* ### Class Diagrams: will be presented later on, after writing first code.
 * Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
 ![](https://github.com/yeseg11/Let-it-know/blob/master/pic/Deployment%20Diagram.png)
 
-*CRC Cards: show the class responsibilities and other classs connection.
+* ### CRC Cards: show the class responsibilities and other classs connection.
 
 ![](https://github.com/yeseg11/Let-it-know/blob/master/pic/CRC%20-%20All.png)
 
-*Class Diagrams: represent the object oriented view and classs asssociations of a system.
+* ### Class Diagrams: represent the object oriented view and classs asssociations of a system.
 
-* State Charts: Describing behaviour inside the application.<br/>
+* ### State Charts: Describing behaviour inside the application.<br/>
 
-### Behaviour
+* ### Behaviour
 #### Display Behaviour 
 ![](https://github.com/yeseg11/Let-it-know/blob/master/pic/State%20Chart%20-%20Display.PNG)
 #### Users Behaviour
@@ -65,16 +65,14 @@ Data store structure:
 
 ## 4. Non-functional Requirements
 
-* Verification will be by e-mail and password.
-* The password Encrypted using MD5.
-* The organization was based server Linux with WHM and Cpanel.
-* The database should be quick.
-* a simple interface that can be understood quickly.
-* The system will work with MySQL database.
-* The system will require the user when registering to agree the terms of use of the organization.
-* The Registration to be free.
+* The application will support a 60 days ahead display.
+* The administrator will log in on a seperate session.
+* Firebase and Facebook response time will be quick.
+* The system will integrate with Firebase database.
+* The user interface will be simple and intuitive for use.
+* The user will not need to register to the system.
 
-Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
+
 
 ## 5. Risk Management
 
