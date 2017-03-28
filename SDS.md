@@ -72,3 +72,5 @@ Data store structure:
 Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
 
 ## 6. User Manual
+
+[User manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
