@@ -39,8 +39,10 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ##     2. UML Modeling
 
-Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
+* Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
 ![](https://github.com/yeseg11/Let-it-know/blob/master/pic/Deployment%20Diagram.png)
+* State Charts: Describing behaviour inside the application.
+![](https://github.com/yeseg11/Let-it-know/blob/master/pic/State%20Chart%20-%20Display.PNG)
 
 
 ##     3. Persistence
