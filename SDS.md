@@ -34,8 +34,8 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ## Related Documentation
 
-* [SDS Review summary] ()
-* [Team-Client conversation] ()
+* [SDS Review summary] (https://www.google.co.il/?gfe_rd=cr&ei=vWfaWNzVJouAaNqQo7AK)
+* [Team-Client conversation] (https://www.google.co.il/?gfe_rd=cr&ei=vWfaWNzVJouAaNqQo7AK)
 
 ##     2. UML Modeling
 
