@@ -71,6 +71,18 @@ Data store structure:
 
 Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
 
+## 5. Risk Management
+
+|   | Risk | Severity | Probability |Response |
+|---|------|----------|-------------|---------|
+| 1 | Unknown development environment| Medium | 2 | 1. Watching tutorials on Youtube.<br/> 2. Formal materials on the internet. <br/> 3. Consulting Dr. Yagel and Yaacov. |
+| 2 | Low performance - server dealing with lots of requests | High | 1 | 1. Using firebase service as a stable platform.|
+| 3 | Unsatisfied Client | Low | 1 | 1. Monthly meeting and monitor our progress. |
+| 4 | Estimations | High | 1 |1. Pre-planned schedule<br/>2. Efficient time use<br/>3. assigning tasks according member's program abilities.<br/>4. Set goals and milestones. |
+| 5 | Inexperienced team | Medium | 2 | 1. Consult Dr. Yagel, Yaacov and Hadas.<br/>2. Share knowledge with other friends in class.|
+| 6 | Changing in client's demands | Medium | 1 | 1. Pre coordination in changes<br/>2. Write the client's requierments and let the client review it. After it's review, consider decline client's changes.|
+| 7 |Disproportional requirements| High | 1 |1. Consider client's requierments and if needed decline.
+
 ## 6. User Manual
 
 [User manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
