@@ -90,3 +90,14 @@ Data store structure:
 ## 6. User Manual
 
 [User manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
+
+##     7. Initial Test Plan
+
+This is an initial test plan. This plan will be change through the development process.<br/>
+
+* Accessing from different browsers .
+* Predfined Facebook page for test use .
+* Choosing the program language and the IDE to work with . 
+* Choose a testing envoirment for the Calendar API .
+* Username/password for adminstrator stored in Firebase database.
+
