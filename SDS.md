@@ -70,3 +70,5 @@ Data store structure:
 * The Registration to be free.
 
 Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
+
+## 6. User Manual
