@@ -32,7 +32,10 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 | 7 | Add event | The Facebook / Google Calendar Manager of an organization adds an event to the organization's calendar that syncs with the app, if authorized. | Medium |
 | 8 | Using App | User can view events synced with the app, switch from monthly / weekly / daily view mode, select an organization's event view, and view the list of recommendations. | Low |
 
+## Related Documentation
 
+* [SDS Review summary] ()
+* [Team-Client conversation] ()
 
 ##     2. UML Modeling
 
