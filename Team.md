@@ -14,7 +14,7 @@
 
 ## Team Diversity
 We are 4 men and 1 woman. 
-Each one of us comes from a different background.  
+Each one of us comes from a different background - for example different views, believes etc..  
 All of us are third year students in software engineering department at JCE.
 Our age range is 21-27.
 
