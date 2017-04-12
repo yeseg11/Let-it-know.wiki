@@ -46,6 +46,8 @@ our sixth step is to add recommendations list and to add optional feautures (dep
 |5|Inexperienced team|Medium|1. Consult Dr. Yagel, Yaacov and Hadas.<br/>2. Share knowledge with other friends in class.|
 |6|Changing in client's demands|Medium|1. Pre coordination in changes<br/>2. Write the client's requierments and let the client review it. After it's review, consider decline client's changes.|
 |7|Disproportional requirements|High|1. Consider client's requierments and if needed decline.
+|8|Complicated group dynamic|Medium|Be more patient and consider bonding activites.
+|9|Tight schedule|Medium|Due to moe'd bet some of us is under high persure.
 
 ## Development
 The software will be developed on Visual Studio Code IDE and Notepad++ and will be tested on 
