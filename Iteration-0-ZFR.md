@@ -24,9 +24,9 @@ The first round design method Scram.
 Visual panel that will help see the status of tasks while working on there Use cases and user stories, as well as infrastructure and required preparations currently known
 
 [TB] (https://huboard.com/moria0525/MadeinJLM-students/#/milestones)
-####Version Control
+#### Version Control
 
-####User Manual && Developers-Manual
+#### User Manual && Developers-Manual
 
 [User Manual] (https://github.com/moria0525/MadeinJLM-students/wiki/User-Manual)
 [Developers-Manual] (https://github.com/moria0525/MadeinJLM-students/wiki/Developers-Manual)
@@ -35,7 +35,7 @@ Visual panel that will help see the status of tasks while working on there Use c
 Iteration 1 MVP page
 [Huboard\iteration 1-] (https://huboard.com/moria0525/MadeinJLM-students/#/milestones?milestone=%5B%22Iteration1%20-%20MVP%22%5D)
 [Issues\iteration 1] (https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
-####Prototype
+#### Prototype
 
 [prototype version] (http://job.madeinjlm.org/)
 [code] (https://github.com/moria0525/MadeinJLM-students/tree/master/mockup)
