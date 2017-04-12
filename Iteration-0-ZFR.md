@@ -11,7 +11,7 @@ At this Iteration we would:
 after defining our expectations we would add a readme file to represent our software defination and create a project page
 
 
-##Iteration goals:
+## Iteration goals:
 
 This document describes how to develop which is required to continue the project. Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply. iteration 0 - ZFR contain:
 
