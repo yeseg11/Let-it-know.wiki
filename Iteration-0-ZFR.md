@@ -42,6 +42,6 @@ Iteration 1 MVP page
 [Issues\iteration 1] (https://github.com/moria0525/MadeinJLM-students/milestones/Iteration1%20-%20MVP)
 #### Prototype
 
-[prototype version] (https://test-9d3f7.firebaseapp.com)
+[prototype version](https://test-9d3f7.firebaseapp.com)
 
 [code](https://github.com/moria0525/MadeinJLM-students/tree/master/mockup)
