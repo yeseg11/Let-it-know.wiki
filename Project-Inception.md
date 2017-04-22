@@ -28,7 +28,7 @@ our sixth step is to add recommendations list and to add optional feautures (dep
 
 #### time Estimation:
 1. Iteration 0 :  1.3.17-9.3.17 (only a few days) .
-2. Iteration 1 :  [Meeting Summery ](https://github.com/yeseg11/Let-it-know/blob/master/docs/meeting.docx)
+2. Iteration 1 :  [Meeting Summery ](https://github.com/yeseg11/Let-it-know/blob/master/docs/meeting.doc)
 
 3. Iteration 2 :  estimated completion time- 3 weeks .
 4. Iteration 3 :  estimates completion time- 4 weeks . 
