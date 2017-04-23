@@ -12,7 +12,7 @@
  
   * [Iteration 0 ZFR](https://github.com/yeseg11/Let-it-know/wiki/Iteration-0-ZFR)
 
-  * [Iteration 1](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1)
+  * [Iteration 1 MVP](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1---MVP)
 
   * [Iteration 2](https://github.com/yeseg11/Let-it-know/wiki/Iteration-2)
 
