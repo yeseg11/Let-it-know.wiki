@@ -2,9 +2,9 @@
 
 ### About the App
 
-"Let It Know" is a web application that offers the gay community a monthly / weekly / daily calendar that includes all the gay community events in Jerusalem offered by "the Open House for Pride and Tolerance in Jerusalem" and other organizations in Jerusalem, the app will also provide recommendations for activities / restaurants etc. that are gay friendly.
+"Let It Know" is a web application that offers the LGBT community a monthly / weekly / daily calendar that includes all the LGBT community events in Jerusalem offered by "the Open House for Pride and Tolerance in Jerusalem" and other organizations in Jerusalem. The app will also provide recommendations for activities / restaurants etc.
 
-You can log on to the app, see all the events that are happening in Jerusalem at your convenience, without missing any event because all the events sync with the facebook pages of the organizations
+You download the application and see all the relevant events in Jerusalem according your convenience, without missing any event because all the events sync with the facebook pages of the organizations.
 
 ### Install
 
