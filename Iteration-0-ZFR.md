@@ -42,7 +42,7 @@ Visual panel that will help see the status of tasks while working on there Use c
 
 Iteration 1 MVP page
 
-[Huboard\iteration 1-need link to project](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1)
+[Project](https://github.com/yeseg11/Let-it-know/projects)
 
 [Issues\iteration 1](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1)
 
