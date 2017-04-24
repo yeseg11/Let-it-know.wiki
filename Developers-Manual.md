@@ -18,7 +18,7 @@ still not sure how client side will look
 
 #### Compilation & Running There is no need in compiling and running, just entering the url. Also a recommendation is written in checking section on how to work.
 
-#### Checking It is highly recommended to work with local host, such as XAMPP, to check yours changes before you commit it.
+#### Checking It is highly recommended to work with local host, such as XAMPP, to check your changes before you commit it.
 
 git clone 'our project'
 Import the Data Base to your local host.
