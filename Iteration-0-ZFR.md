@@ -31,8 +31,8 @@ Visual panel that will help see the status of tasks while working on there Use c
 
 #### Version Control
 
-
-#### User Manual && Developers-Manual
+---
+## User Manual && Developers-Manual
 
 [User Manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
 
