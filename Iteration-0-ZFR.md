@@ -44,7 +44,7 @@ Iteration 1 MVP page
 
 [Project](https://github.com/yeseg11/Let-it-know/projects)
 
-[Issues\iteration 1](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1)
+[Issues\iteration 1](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1---MVP)
 
 #### Prototype
 
