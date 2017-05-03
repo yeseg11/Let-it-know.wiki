@@ -1,4 +1,4 @@
-* [Home](https://github.com/yeseg11/Let-it-know/wiki)
+* * [Home](https://github.com/yeseg11/Let-it-know/wiki)
 
 * [Team](https://github.com/yeseg11/Let-it-know/wiki/Team)
 
@@ -22,9 +22,9 @@
 
 * Manuals:
  
- * [User Manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
- * [Developers Manual](https://github.com/yeseg11/Let-it-know/wiki/Developers-Manual)
+  * [User Manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
+  * [Developers Manual](https://github.com/yeseg11/Let-it-know/wiki/Developers-Manual)
 
 * Reviews:
 
- * [SDS review](https://github.com/yeseg11/Let-it-know/wiki/SDS----Review-Summary)
+  * [SDS review](https://github.com/yeseg11/Let-it-know/wiki/SDS----Review-Summary)
