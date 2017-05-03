@@ -39,7 +39,8 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ##     2. UML Modeling
 
-* ### Class Diagrams: will be presented later on, after writing first code.
+* ### Class Diagrams: Present class diagram of the DB
+![](https://github.com/yeseg11/Let-it-know/blob/master/pic/sds%20uml.PNG)
 * Deployment Diagram: Description of visualize the topology of the hardware and devices of system where the software components are deployed.
 ![](https://github.com/yeseg11/Let-it-know/blob/master/pic/Deployment%20Diagram.png)
 
