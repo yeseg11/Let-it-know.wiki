@@ -1,7 +1,8 @@
 # Developers Manual Page
 
-Code access You can find and download in the code [page](https://github.com/yeseg11/Let-it-know)
-####Summary of API options
+Code access You can find and download in the code [page](https://github.com/yeseg11/Let-it-know).
+
+#### Summary of API options
 
 #### Project code The code is managed on 'github', and written the following languages:
 
