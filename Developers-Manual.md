@@ -3,7 +3,9 @@
 Code access You can find and download in the code [page](https://github.com/yeseg11/Let-it-know/tree/master/src).
 
 #### Summary of API options
+
 The version's of the code will update in this [Version](https://github.com/yeseg11/Let-it-know/tree/master/src) link.
+furhter documentation is available on our [User manual page](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
 
 #### Project code The code is managed on 'github', and written the following languages:
 
