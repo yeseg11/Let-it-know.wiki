@@ -13,10 +13,12 @@
 <img src="https://avatars3.githubusercontent.com/u/26056415?v=3&s=460" alt="Jessica Lord" width="100" height="100"><sup></sup>
 
 ## Team Diversity
-We are 4 men and 1 woman. 
-Each one of us comes from a different background - for example different views, believes etc..  
+We are 4 men and 1 woman.<br/> 
+Each one of us comes from a different background - one female is religious, one is extremely secular, one made aliyah, one has ADHD issues and one is gay. 
 All of us are third year students in software engineering department at JCE.
-Our age range is 21-27.
+Our age range is 21-27. 
+
+
 
 
 
