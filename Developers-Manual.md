@@ -27,6 +27,5 @@ Import the Data Base to your local host.
 
 #### Bugs
 
-For bugs support please contact the [team](https://github.com/yeseg11/Let-it-know/wiki/Team)
-
+For bugs and next steps [Main projects missions](https://github.com/yeseg11/Let-it-know/projects/1)
 
