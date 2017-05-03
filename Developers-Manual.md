@@ -1,6 +1,6 @@
 # Developers Manual Page
 
-Code access You can find and download in the code [page](https://github.com/yeseg11/Let-it-know).
+Code access You can find and download in the code [page](https://github.com/yeseg11/Let-it-know/tree/master/src).
 
 #### Summary of API options
 The version's of the code will update in this [Version](https://github.com/yeseg11/Let-it-know/tree/master/src) link.
@@ -28,4 +28,3 @@ Import the Data Base to your local host.
 #### Bugs
 
 For bugs and next steps [Main projects missions](https://github.com/yeseg11/Let-it-know/projects/1)
-
