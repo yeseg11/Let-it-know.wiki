@@ -60,9 +60,16 @@ In this document you will find several diagrams: Deployment diagram, CRC Cards, 
 
 ##     3. Persistence
 
-All the data will be saved on mysql DataBase.
-Data store structure:
+All the data will be saved on Firebase DataBase.
+Data store structure: 
+* /Crds/ will store the user database to let the manager change and view all the users ("control") as required.
+* /Users/ will include all the connections between user and it's allocated color.
+* /Facebook/ will include all the facebook pages included by user and the user that added that facebook page.
+* /admin will store a viewable form to all the users to know who's the admin ("control") as required.
+* /names/ will store any connection between a user and a possible nickname for it.
 
+Firebase Auth will store the authentication tokens and username databases required for the login command. 
+  
 ## 4. Non-functional Requirements
 
 * The application will support a 60 days ahead display.
