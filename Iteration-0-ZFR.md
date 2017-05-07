@@ -31,6 +31,8 @@ Visual panel that will help see the status of tasks while working on there Use c
 
 #### Version Control
 
+[live application](https://test-9d3f7.firebaseapp.com)
+
 ## Documentation
   
 ### User Manual && Developers-Manual
