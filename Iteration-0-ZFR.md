@@ -1,5 +1,3 @@
-# Still under construction
-
 
 At this Iteration we would:   
 
