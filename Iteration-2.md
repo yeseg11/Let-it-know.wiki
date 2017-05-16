@@ -4,8 +4,8 @@ In this iteration we would:
 
  * Fix URL on manual event .
  * Add Google Calendar support .
- * Display calendar view (monthly or agenda).
- * Present events to users.
+ * Display calendar view (monthly or agenda) .
+ * Present events to users .
 
 
 ## Iteration goals:
@@ -32,9 +32,10 @@ In this iteration we would:
 
 ### Iteration 3 :
 
-[Project](https://github.com/yeseg11/Let-it-know/projects)
-
 [iteration 3](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3)
+
+### Project :
+[Project](https://github.com/yeseg11/Let-it-know/projects)
 
 #### Prototype
 
