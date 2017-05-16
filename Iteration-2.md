@@ -1,4 +1,4 @@
-# Still under construction
+# Iteration 2
 
 
 In this Iteration we will handle the database phase for our software.
