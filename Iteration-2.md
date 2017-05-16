@@ -1,5 +1,11 @@
 # Iteration 2
 
+## Table of contents
+
+* [Iteration goals](https://github.com/yeseg11/Let-it-know/wiki/Iteration-2#iteration-goals)
+* [Documentation](https://github.com/yeseg11/Let-it-know/wiki/Iteration-2#documentation)
+* [Next iteration](https://github.com/yeseg11/Let-it-know/wiki/Iteration-2#iteration-3-)
+
 In this iteration we would:   
 
  * Fix URL on manual event .
