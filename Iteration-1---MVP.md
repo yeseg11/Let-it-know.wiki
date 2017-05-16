@@ -1,5 +1,14 @@
 ### Iteration 1 - MVP
 
+## Table of contents
+
+* [Team roles](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1---MVP#team-roles)
+* [Task Management](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1---MVP#task-management)
+* [Documentation](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1---MVP#documentation)
+* [Meeting Summaries](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1---MVP#meeting-summaries)
+* [Process, Methods & Tools](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1---MVP#process-methods--tools)
+
+
 At this Iteration we would have a prototype software in hand.
 
 The prototype software would:
