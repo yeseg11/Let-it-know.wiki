@@ -1,13 +1,11 @@
 # Iteration 2
 
-At this Iteration we would:   
+In this iteration we would:   
 
-* Define expectations
-* Define Iterations
-* Define our goals
-* Define our software and it's subsoftware hierarchy
-
-after defining our expectations we would add a readme file to represent our software defination and create a project page
+ * Fix URL on manual event .
+ * Add Google Calendar support .
+ * Display calendar view (monthly or agenda).
+ * Present events to users.
 
 
 ## Iteration goals:
@@ -32,11 +30,11 @@ after defining our expectations we would add a readme file to represent our soft
 
 ## Next iteration:
 
-Iteration 1 MVP page
+### Iteration 3 :
 
 [Project](https://github.com/yeseg11/Let-it-know/projects)
 
-[Issues\iteration 1](https://github.com/yeseg11/Let-it-know/wiki/Iteration-1---MVP)
+[iteration 3](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3)
 
 #### Prototype
 
