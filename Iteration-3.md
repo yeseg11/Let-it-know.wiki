@@ -4,6 +4,7 @@
 - [ ] #11 Add recommendations to recommened list.
 - [ ] #12 Delete recommendations from recommened list.
 - [ ] #13 Adding and granting permissions to organizations.
+- [ ] #28 Fix "Pending" button on manual event.
 
 at this stage we would review our current code and add fixes to it to apply it's need to our client
 
