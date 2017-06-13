@@ -1,4 +1,4 @@
-* * [Home](https://github.com/yeseg11/Let-it-know/wiki)
+*  [Home](https://github.com/yeseg11/Let-it-know/wiki)
 
 * [Team](https://github.com/yeseg11/Let-it-know/wiki/Team)
 
