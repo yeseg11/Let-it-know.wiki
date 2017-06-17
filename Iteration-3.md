@@ -13,7 +13,7 @@ at this stage we would also merge all our subsystems and add dynamics to it, we 
 
 
 ---------------
-# Iteration 2
+# Iteration 3 <br/>
 
 ## Table of contents
 
@@ -51,9 +51,9 @@ In this iteration we would:
 
 ## Next iteration:
 
-### Iteration 3 :
+### Iteration 4 :
 
-[iteration 3](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3)
+[iteration 4](https://github.com/yeseg11/Let-it-know/wiki/Iteration-4)
 
 ### Project :
 [Project](https://github.com/yeseg11/Let-it-know/projects)
