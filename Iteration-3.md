@@ -35,7 +35,7 @@ In this iteration we would:
 
 #### Product Backlog
 
-[Goals](https://github.com/yeseg11/Let-it-know/issues/35)
+[Goals](https://github.com/yeseg11/Let-it-know/issues/33)
 
 #### Version Control
 
