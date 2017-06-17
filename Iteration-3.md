@@ -17,9 +17,9 @@ at this stage we would also merge all our subsystems and add dynamics to it, we 
 
 ## Table of contents
 
-* [Iteration goals](https://github.com/yeseg11/Let-it-know/wiki/Iteration-2#iteration-goals)
-* [Documentation](https://github.com/yeseg11/Let-it-know/wiki/Iteration-2#documentation)
-* [Next iteration](https://github.com/yeseg11/Let-it-know/wiki/Iteration-2#iteration-3-)
+* [Iteration goals](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3#iteration-goals)
+* [Documentation](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3#documentation)
+* [Next iteration](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3#iteration-4-)
 
 In this iteration we would:   
 
