@@ -20,7 +20,7 @@ In this iteration we would:
 
 #### Product Backlog
 
-[TB](https://github.com/yeseg11/Let-it-know/milestones)
+[Iteration goals](https://github.com/yeseg11/Let-it-know/issues/35)
 
 #### Version Control
 
