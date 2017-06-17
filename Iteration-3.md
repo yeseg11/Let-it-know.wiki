@@ -1,7 +1,7 @@
 # Iteration 3 <br/>
 
 #### TODO issues
-- [] #11 Add recommendations to recommened list.
+- [x] #11 Add recommendations to recommened list.
 - [ ] #12 Delete recommendations from recommened list.
 - [ ] #13 Adding and granting permissions to organizations.
 - [ ] #28 Fix "Pending" button on manual event.
