@@ -1,20 +1,5 @@
 # Iteration 3 <br/>
 
-#### TODO issues
-- [x] #11 Add recommendations to recommened list.
-- [ ] #12 Delete recommendations from recommened list.
-- [ ] #13 Adding and granting permissions to organizations.
-- [ ] #28 Fix "Pending" button on manual event.
-
-at this stage we would review our current code and add fixes to it to apply it's need to our client
-
-at this stage we would also merge all our subsystems and add dynamics to it, we would also redesign Auth system creator if possible
-
-
-
----------------
-# Iteration 3 <br/>
-
 ## Table of contents
 
 * [Iteration goals](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3#iteration-goals)
@@ -30,7 +15,6 @@ In this iteration we would:
 
 
 ## Iteration goals:
-
 
 
 #### Product Backlog
