@@ -22,7 +22,7 @@
 
 * Manuals:
  
-  * [User Manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
+  * [User Manual(WEB)](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
   * [Developers Manual](https://github.com/yeseg11/Let-it-know/wiki/Developers-Manual)
 
 * Reviews:
