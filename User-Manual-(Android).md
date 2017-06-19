@@ -23,3 +23,9 @@ this is the app's main page, you can see the "coming out" logo and three buttons
 * "סנן אירועים לפי ארגון" - this option will give you the ability to choose which organizations you want to follow and see their events
 * "צא מהאפליקציה" - closing the app.
 
+#### calender page 
+ in this page you see the calender, the blank cubes represent days with no event, the painted cubes are days with an events belongs to the organization with this specific color. 
+the right and left arrows will show you monthes forward and backwards. 
+if you click at any cube you can see a short description of the event, and a button "הצג את האירוע" will pop, this button gives you more detailes about the event, and you always have the opting to go back to previous page with the button "חזור".
+
+
