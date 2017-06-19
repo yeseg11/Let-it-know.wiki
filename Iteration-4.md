@@ -43,4 +43,4 @@ In this iteration we would:
 
 [Web code](https://github.com/yeseg11/Let-it-know/tree/master/src)
 
-[Android code]()
+[Android code](https://play.google.com/apps/testing/com.jerusalem_open_house.let_it_know.letitknow)
