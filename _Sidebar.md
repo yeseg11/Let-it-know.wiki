@@ -22,7 +22,7 @@
 
 * Manuals:
   * [User Manual(Android)](https://github.com/yeseg11/Let-it-know/wiki/user-manual-(Android))
-  * [User Manual(WEB)](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
+  * [User Manual(WEB)](https://github.com/yeseg11/Let-it-know/wiki/User-Manual(WEB))
   * [Developers Manual](https://github.com/yeseg11/Let-it-know/wiki/Developers-Manual)
 
 * Reviews:
