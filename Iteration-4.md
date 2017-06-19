@@ -6,19 +6,14 @@
 * [Documentation](https://github.com/yeseg11/Let-it-know/wiki/Iteration-4#documentation)
 * [Next iteration](https://github.com/yeseg11/Let-it-know/wiki/Iteration-4#next-iteration)
 
-In this iteration we would:   
-
- * Fix URL on manual event .
- * Add Google Calendar support .
- * Display calendar view (monthly or agenda) .
- * Present events to users .
-
+  
 
 ## Iteration goals:
 
 
 #### Product Backlog
 
+In this iteration we would: 
 [Goals](https://github.com/yeseg11/Let-it-know/issues/36)
 
 #### Version Control
