@@ -31,7 +31,9 @@ In this iteration we would:
   
 ### User Manual && Developers-Manual
 
-[User Manual](https://github.com/yeseg11/Let-it-know/wiki/user-manual)
+[User Manual(WEB)](https://github.com/yeseg11/Let-it-know/wiki/User-Manual(WEB))
+
+[User Manual(Android)](https://github.com/yeseg11/Let-it-know/wiki/User-Manual-(Android))
 
 [Developers-Manual](https://github.com/yeseg11/Let-it-know/wiki/Developers-Manual)
 
