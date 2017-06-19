@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-* [Iteration goals](https://github.com/yeseg11/Let-it-know/wiki/Iteration-4/_edit#iteration-goals)
+* [Iteration goals](https://github.com/yeseg11/Let-it-know/wiki/Iteration-4#iteration-goals)
 * [Documentation](https://github.com/yeseg11/Let-it-know/wiki/Iteration-4/_edit#documentation)
 * [Next iteration](https://github.com/yeseg11/Let-it-know/wiki/Iteration-3#iteration-4-)
 
