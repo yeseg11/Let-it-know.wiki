@@ -23,6 +23,15 @@ this is the app's main page, you can see the "coming out" logo and three buttons
 * "סנן אירועים לפי ארגון" - this option will give you the ability to choose which organizations you want to follow and see their events
 * "צא מהאפליקציה" - closing the app.
 
+![main page](https://github.com/yeseg11/Let-it-know/blob/master/pic/%D7%93%D7%A3%20%D7%A8%D7%90%D7%A9%D7%99.png)
+
+
+
+
+
+
+
+
 #### calender page 
  in this page you see the calender, the blank cubes represent days with no event, the painted cubes are days with an events belongs to the organization with this specific color. 
 the right and left arrows will show you monthes forward and backwards. 
