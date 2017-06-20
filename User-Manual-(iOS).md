@@ -10,7 +10,7 @@
 
 2: Push the share button ![sharebutton](https://support.apple.com/library/APPLE/APPLECARE_ALLGEOS/Product_Help/en_US/PUBLIC_USERS/134388/IL_ShareiOS.png).
 
-3: Push 'Add to home screen' button (http://www.geoknow.net/Graphics/Icon-add-to-home-screen.png).
+3: Push 'Add to home screen' button ![add-to-home-screen](http://www.geoknow.net/Graphics/Icon-add-to-home-screen.png).
 
 4: In your home screen you will see a new "app" with the name "Coming out". 
 
