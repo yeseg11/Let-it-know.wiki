@@ -31,18 +31,7 @@ all you need to do it's check the pages that you like in the button of the scree
 (https://github.com/yeseg11/Let-it-know/blob/master/video/ios%20video.MP4)
 
 
-#### organization filter page 
-here you can choose the organizations you want to see their events
 
-
- ![organizations fiter page](https://github.com/yeseg11/Let-it-know/blob/master/pic/%D7%A1%D7%99%D7%A0%D7%95%D7%9F%20%D7%90%D7%A8%D7%92%D7%95%D7%A0%D7%99%D7%9D.png)
-
-
-#### event details page 
-
-after you clicked the button "הצג את האירוע" you got a page similar to this, this is the full description of the event you chose on the calender
-
- ![event page](https://github.com/yeseg11/Let-it-know/blob/master/pic/%D7%A4%D7%A8%D7%98%D7%99%20%D7%90%D7%99%D7%A8%D7%95%D7%A2.png)
 
 
 
