@@ -28,10 +28,9 @@ all you need to do it's check the pages that you like in the button of the scree
 
 #### Add the app video
 
-(https://github.com/yeseg11/Let-it-know/blob/master/video/ios%20video.MP4)
+[download](https://github.com/yeseg11/Let-it-know/blob/master/video/ios%20video.MP4)
 
-
-
+![gif](https://github.com/yeseg11/Let-it-know/blob/master/video/ios-video.gif)
 
 
 
