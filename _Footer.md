@@ -1,1 +1,1 @@
-### © Copyright by Avi Cohen, Omri Terem, Meitar Shukrun, Sagi Marciano, Ze'ev Melumian.    
+### © Copyright by Avi Cohen, Sagi Marciano.    
